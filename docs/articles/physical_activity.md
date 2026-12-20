@@ -7,7 +7,7 @@ individual engages in physical activity per week and the prevalence of
 diabetes. Age, gender, race, and BMI are also considered as potential
 covariates in the analysis.
 
-### Data Provenance
+## Data Provenance
 
 The data were obtained from the NHANES R package, which contains data
 derived from the National Health and Nutrition Examination Survey
@@ -16,7 +16,7 @@ NHANES collects demographic, socioeconomic, dietary, and health-related
 information to assess the health and nutritional status of the U.S.
 population.
 
-### Initial Data Cleaning
+## Initial Data Cleaning
 
 The first step was to select the variables relevant to the research
 question: participant ID, number of physically active days, diabetes
@@ -174,7 +174,7 @@ directly address the research question. However, the substantial
 missingness may introduce selection bias and limit the generalizability
 of the findings.
 
-### Data Exploration
+## Data Exploration
 
 ``` r
 
@@ -643,7 +643,7 @@ significance level. Overall, there was insufficient evidence of an
 association between physical activity frequency and the odds of
 prevalent diabetes in the analytical sample.
 
-### Limitations
+## Limitations
 
 Several limitations should be considered when interpreting these
 findings. First, approximately 53.37% of observations were missing
@@ -673,7 +673,7 @@ Consequently, confidence intervals and p-values should be interpreted
 cautiously, and the findings should not be generalized to the entire
 U.S. population.
 
-### Conclusion
+## Conclusion
 
 This study examined the association between physical activity frequency
 and prevalent diabetes using data from NHANES. Logistic regression

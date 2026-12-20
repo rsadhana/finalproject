@@ -57,11 +57,52 @@
   <main id="main" class="col-md-9"><div class="section level1">
 <div class="page-header"><h1 id="finalproject">finalproject<a class="anchor" aria-label="anchor" href="#finalproject"></a>
 </h1></div>
-<p>Instructions and template for projects for 2026 HSPH BST260</p>
-<p>Your project will be a working GitHub pages site that presents your interpretation of features of public health datasets.</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/instructions.html" class="external-link">instructions</a> to set up the infrastructure for your project and to learn about available datasets</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/stubs.html" class="external-link">project suggestion text</a> for some suggestions of how you might proceed with project work on selected datasets. More content will be added to this page in the near future.</p>
 </div>
+<div class="section level1">
+<h1 id="exploring-public-health-through-statistical-modeling">Exploring Public Health Through Statistical Modeling<a class="anchor" aria-label="anchor" href="#exploring-public-health-through-statistical-modeling"></a>
+</h1>
+<p>BST 260: Introduction to Data Science — Fall 2026</p>
+<div class="section level2">
+<h2 id="welcome">Welcome!<a class="anchor" aria-label="anchor" href="#welcome"></a>
+</h2>
+<p>This project explores two public health research questions through statistical modeling, exploratory data analysis, and data visualization. Using publicly available health and surveillance data, these analyses investigate patterns in chronic disease and foodborne illness to better understand factors associated with population health outcomes.</p>
+<p>The project demonstrates the application of reproducible data science methods, including data cleaning, visualization, logistic regression, and negative binomial regression, to real-world public health questions.</p>
+</div>
+<div class="section level2">
+<h2 id="project-1-physical-activity-and-diabetes">Project 1: Physical Activity and Diabetes<a class="anchor" aria-label="anchor" href="#project-1-physical-activity-and-diabetes"></a>
+</h2>
+<p>Does the frequency of physical activity relate to the odds of diabetes?</p>
+<p>Using data from the National Health and Nutrition Examination Survey (NHANES), this analysis investigates the association between the number of days an individual engages in physical activity per week and diabetes status. Logistic regression models are used to examine this relationship while accounting for demographic characteristics and body mass index (BMI).</p>
+<p>The analysis did not identify a statistically significant association between physical activity frequency and diabetes status in the primary models.</p>
+</div>
+<div class="section level2">
+<h2 id="project-2-seasonal-and-geographic-patterns-of-foodborne-illness">Project 2: Seasonal and Geographic Patterns of Foodborne Illness<a class="anchor" aria-label="anchor" href="#project-2-seasonal-and-geographic-patterns-of-foodborne-illness"></a>
+</h2>
+<p>How does the frequency of reported foodborne illness outbreaks vary across seasons and geographic regions in the United States?</p>
+<p>Using foodborne illness surveillance data and U.S. Census population estimates, this analysis examines seasonal and regional differences in reported outbreaks. Negative binomial regression models are used to account for overdispersion, population size, and temporal trends.</p>
+<p>The analysis identified significant seasonal and regional differences in reported outbreak rates, highlighting the importance of geographic and temporal factors in foodborne illness surveillance.</p>
+</div>
+<div class="section level2">
+<h2 id="data-sources">Data Sources<a class="anchor" aria-label="anchor" href="#data-sources"></a>
+</h2>
+<ul>
+<li><a href="https://www.cdc.gov/nchs/nhanes/" class="external-link">National Health and Nutrition Examination Survey (NHANES)</a></li>
+<li><a href="https://www.cdc.gov/nors/" class="external-link">CDC National Outbreak Reporting System (NORS)</a></li>
+<li><a href="https://www.census.gov/programs-surveys/popest.html" class="external-link">U.S. Census Bureau Population Estimates</a></li>
+</ul>
+</div>
+<div class="section level2">
+<h2 id="reproducibility">Reproducibility<a class="anchor" aria-label="anchor" href="#reproducibility"></a>
+</h2>
+<p>All analyses were conducted in R, with source code, statistical methods, visualizations, and interpretations provided within the individual project articles. This website was developed using pkgdown and is hosted through GitHub Pages.</p>
+</div>
+<div class="section level2">
+<h2 id="acknowledgments">Acknowledgments<a class="anchor" aria-label="anchor" href="#acknowledgments"></a>
+</h2>
+<p>This project was completed as part of BST 260 at the Harvard T.H. Chan School of Public Health under the instruction of Dr. Vincent Carey.</p>
+</div>
+</div>
+
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
 <ul class="list-unstyled">

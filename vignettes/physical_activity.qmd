@@ -6,9 +6,10 @@ execute:
   message: false
   echo: true
   error: false
+  code-fold: true
 ---
 
-# How does the number of days an individual have physical activity relate to diabetes?
+## How does the number of days an individual have physical activity relate to diabetes?
 
 This analysis explores the relationship between the number of days an individual engages in physical activity per week and the prevalence of diabetes. Age, gender, race, and BMI are also considered as potential covariates in the analysis.
 
@@ -267,7 +268,7 @@ dat |>
   knitr::kable(digits = 2)
 ```
 
-# **Statistical Methods**
+## **Statistical Methods**
 
 Since diabetes status is a binary outcome, logistic regression will be used to estimate the association between physical activity frequency and the odds of prevalent diabetes.
 

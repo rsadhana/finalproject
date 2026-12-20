@@ -7,7 +7,7 @@ United States. Understanding seasonal and geographic variation in
 reported outbreaks may help inform disease surveillance and prevention
 strategies.
 
-### Research Question
+## Research Question
 
 How do reported foodborne illness outbreak rates vary by season and
 geographic region in the United States?
@@ -172,6 +172,8 @@ stopifnot(
   sum(state_month$Outbreak_Count) == nrow(foodborne_clean)
 )
 ```
+
+## Exploratory Data Analysis
 
 The mean number of reported outbreaks per state-month was 1.38 (SD =
 2.08), with a median of one outbreak and a range of 0–21. Approximately
